@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Basic Webpage</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        html, body { height: 100%; margin: 0; }
+        .container { min-height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; font-family: Arial, Helvetica, sans-serif; }
+        button { padding: 10px 16px; font-size: 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; border: none; background: transparent; }
+        button:focus { outline: 2px solid #146fbf; outline-offset: 3px; }
+        .logo { width: 64px; height: 64px; display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hello, world!</h1>
+        <p>A minimal centered page — ready to customize.</p>
+        <button id="sayHi" aria-label="Open Assumption College website">
+            <img src="logo.svg" alt="Assumption College logo" class="logo">
+        </button>
+    </div>
+    <script>
+        document.getElementById('sayHi').addEventListener('click', function () {
+            window.open('https://www.bing.com/ck/a?!&&p=21af5976956518283f5755f248529d963d95c2f23b27fd2428c118922dbf5309JmltdHM9MTc3MTcxODQwMA&ptn=3&ver=2&hsh=4&fclid=0f5c3e09-c5d5-66c3-2344-2a1cc4786752&psq=assumption+college+changanacherry&u=a1aHR0cHM6Ly93d3cuYXNzdW1wdGlvbmNvbGxlZ2UuZWR1LmluLw', '_blank', 'noopener');
+        });
+    </script>
+
+</body>
+</html>
